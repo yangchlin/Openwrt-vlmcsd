@@ -8,7 +8,6 @@ USE_PROCD=1
 
 PROG=/usr/bin/vlmcsd
 INI=/etc/vlmcsd.ini
-KMD=/etc/vlmcsd.kmd
 
 start_service() {
 	[ -x "$PROG" ] || return 0
@@ -21,7 +20,7 @@ start_service() {
 	config_get_bool verbose config verbose 0
 
 	procd_open_instance
-	procd_set_param command "$PROG" -i "$INI" -k "$KMD" -p "$port"
+	procd_set_param command "$PROG" -i "$INI" -p "$port"
 	[ -n "$listen" ] && [ "$listen" != "0.0.0.0" ] && \
 		procd_append_param command -L "$listen"
 	[ "$verbose" = "1" ] && procd_append_param command -v

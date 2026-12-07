@@ -46,7 +46,7 @@ define Package/vlmcsd/install
 	$(INSTALL_BIN) $(PKG_BUILD_DIR)/bin/vlmcs $(1)/usr/bin/vlmcs
 	$(INSTALL_DIR) $(1)/etc
 	$(INSTALL_BIN) $(PKG_BUILD_DIR)/config/vlmcsd.ini $(1)/etc/vlmcsd.ini
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/config/vlmcsd.kmd $(1)/etc/vlmcsd.kmd
+	# 新版 vlmcsd 源码已内置 KMS 密钥，没有 config/vlmcsd.kmd，不再安装
 	# init 脚本由 luci-app-vlmcsd 提供，这里不装，避免文件冲突
 endef
 
