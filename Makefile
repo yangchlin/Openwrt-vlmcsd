@@ -47,8 +47,7 @@ define Package/vlmcsd/install
 	$(INSTALL_DIR) $(1)/etc
 	$(INSTALL_BIN) $(PKG_BUILD_DIR)/config/vlmcsd.ini $(1)/etc/vlmcsd.ini
 	$(INSTALL_BIN) $(PKG_BUILD_DIR)/config/vlmcsd.kmd $(1)/etc/vlmcsd.kmd
-	$(INSTALL_DIR) $(1)/etc/init.d
-	$(INSTALL_BIN) ./files/vlmcsd.init $(1)/etc/init.d/vlmcsd
+	# init 脚本由 luci-app-vlmcsd 提供，这里不装，避免文件冲突
 endef
 
 $(eval $(call BuildPackage,vlmcsd))

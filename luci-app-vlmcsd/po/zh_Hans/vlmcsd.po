@@ -1,0 +1,35 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "KMS 服务器"
+msgstr "KMS 服务器"
+
+msgid "vlmcsd 是一个 KMS 模拟器，用于激活 Windows / Office。"
+msgstr "vlmcsd 是一个 KMS 模拟器，用于激活 Windows / Office。"
+
+msgid "设置"
+msgstr "设置"
+
+msgid "启用"
+msgstr "启用"
+
+msgid "开机自动启动 vlmcsd 服务"
+msgstr "开机自动启动 vlmcsd 服务"
+
+msgid "监听端口"
+msgstr "监听端口"
+
+msgid "KMS 服务端口，默认 1688"
+msgstr "KMS 服务端口，默认 1688"
+
+msgid "详细日志"
+msgstr "详细日志"
+
+msgid "记录更多日志，便于排查问题"
+msgstr "记录更多日志，便于排查问题"
+
+msgid "监听地址"
+msgstr "监听地址"
+
+msgid "留空监听所有地址（0.0.0.0）"
+msgstr "留空监听所有地址（0.0.0.0）"

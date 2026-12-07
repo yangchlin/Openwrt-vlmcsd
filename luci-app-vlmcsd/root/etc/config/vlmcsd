@@ -1,0 +1,5 @@
+config vlmcsd 'config'
+	option enabled '1'
+	option port '1688'
+	option verbose '0'
+	option listen '0.0.0.0'
